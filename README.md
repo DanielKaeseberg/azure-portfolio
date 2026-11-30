@@ -20,6 +20,9 @@ The application is built using a serverless architecture on Azure, split into a 
 * **Azure Cosmos DB (Table API):** NoSQL database for the visitor counter.
 * **GitHub Actions:** CI/CD pipeline.
 
+## Demo Screenshot
+<img width="829" height="603" alt="image" src="https://github.com/user-attachments/assets/1655e327-e9cb-4e0d-a0ac-a9fbe8db9894" />
+
 ## Setup and Deployment
 
 ### Prerequisites
